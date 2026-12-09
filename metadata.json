@@ -1,0 +1,6 @@
+{
+  "name": "TASCAM 144/244 Portastudio",
+  "description": "Emulador interactivo de portaestudio analógico de 4 pistas en casete inspirado en los clásicos TASCAM 144 y 244.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

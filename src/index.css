@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Chakra Petch", sans-serif;
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #111215;
+    color: #f4f4f2;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Brushed aluminum faceplate inspired by Tascam 144 */
+.tascam-aluminum {
+  background:
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.03) 0px,
+      rgba(255, 255, 255, 0.03) 1px,
+      rgba(0, 0, 0, 0.025) 1px,
+      rgba(0, 0, 0, 0.025) 2px
+    ),
+    linear-gradient(180deg, #dadde2 0%, #c8ccd3 45%, #bcc1c9 100%);
+}
+
+/* Dark graphite anodized bridge inspired by Tascam 244 */
+.tascam-graphite {
+  background:
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.015) 0px,
+      rgba(255, 255, 255, 0.015) 1px,
+      rgba(0, 0, 0, 0.04) 1px,
+      rgba(0, 0, 0, 0.04) 2px
+    ),
+    linear-gradient(180deg, #25282e 0%, #1c1e23 55%, #16181c 100%);
+}
+
+/* Walnut/charcoal studio side-cheeks */
+.tascam-cheek {
+  background: linear-gradient(90deg, #1b1817 0%, #2b2421 40%, #181514 100%);
+}
+
+/* Backlit warm VU meter glass */
+.vu-glass {
+  background: radial-gradient(ellipse at 50% 85%, #ffe6ad 0%, #f5cb77 52%, #cb9847 100%);
+  box-shadow:
+    inset 0 2px 6px rgba(0, 0, 0, 0.45),
+    inset 0 -3px 10px rgba(255, 224, 145, 0.35),
+    0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+/* Hardware recessed well */
+.hardware-well {
+  box-shadow:
+    inset 0 2px 5px rgba(0, 0, 0, 0.55),
+    0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+/* Tactile raised button */
+.transport-key {
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.2),
+    0 3px 0 #0c0d10,
+    0 4px 6px rgba(0, 0, 0, 0.45);
+  transition: transform 90ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 90ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.transport-key:active,
+.transport-key-pressed {
+  transform: translateY(2px);
+  box-shadow:
+    inset 0 2px 4px rgba(0, 0, 0, 0.6),
+    0 1px 0 #0c0d10;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
